@@ -158,8 +158,9 @@ flowchart LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com
+cd Ecommerce-Revenue-Leakage-Analysis
+
 
 # 2. Install dependencies
 pip install pandas jupyter
@@ -176,12 +177,13 @@ Open the `.xlsx` in Excel and the `.pbix` in Power BI Desktop to explore the das
 
 ## 👨‍💻 About the Author
 
-**Jaypal Prajapati**
+**Jaypal Prajapati**  
 *Data Analyst | Data Engineering | PGCP-DBDA (CDAC Noida) | M.Sc. Mathematics*
 
-[![LinkedIn] www.linkedin.com/in/jaypal-prajapati    
-[![GitHub] [(https://github.com/jaypalprajapati532)]
-[![Email] jaypalprajapati532@gmail.com    
+* **LinkedIn:** [linkedin.com/in/jaypal-prajapati](https://linkedin.com)
+* **GitHub:** [github.com/jaypalprajapati532](https://github.com/jaypalprajapati532)
+* **Email:** [jaypalprajapati532@gmail.com](jaypalprajapati532@gmail.com)
+* **Mobile:** [08934885558](08934885558)
 
 ⭐ *If you found this project useful, please star the repository!*
 
