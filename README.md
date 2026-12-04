@@ -91,7 +91,7 @@ flowchart LR
 
 <div align="center">
 
-![Excel Interactive Dashboard](Excel_Dashboard.png)
+![Excel Interactive Dashboard](Excel_Dashboard.png.png)
 
 </div>
 
@@ -104,7 +104,7 @@ flowchart LR
 
 <div align="center">
 
-![Power BI Executive Dashboard](powerbi_dashboard.png)
+![Power BI Executive Dashboard](powerbi_dashboard.png.png)
 
 </div>
 
